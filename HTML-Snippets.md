@@ -1,5 +1,4 @@
 TABLE OF CONTENTS:
-- [SASS PERSONAL LIBRARY](#sass-personal-library)
 - [Project's wikipedia table of contents:](#projects-wikipedia-table-of-contents)
 - [Alerts <a name="alerts"></a>](#alerts-)
 - [Button Badge <a name="button_badge"></a>](#button-badge-)
