@@ -9,8 +9,8 @@ TABLE OF CONTENTS:
 
 ## Box Model: all-border() <a name="all_border"></a>
 
-   To import this mixin just add the following line to your scss file: <span style="color:red; font-style:italic; font-weight:bold;">@import 'utilities/box_model/_all-border';</span>.
-   The <span style="color:red; font-style:italic; font-weight:bold;">all-border</span> mixin is accepting 4 arguments: <span style="font-style:italic; font-weight:bold;">\$var_border_top_width</span>, <span style="font-style:italic; font-weight:bold;">\$var_border_right_width</span>, <span style="font-style:italic; font-weight:bold;">\$var_border_bottom_width</span> and <span style="font-style:italic; font-weight:bold;">\$var_border_left_width</span>. This mixin will set up the following CSS properties: border-width, border-style: solid and border-color: #000000. Examples of usage:
+   To import this mixin just add the following line to your scss file: <span style="color:red; font-style:italic; font-weight:bold;">@import 'utilities/box_model/_all-border';</span>
+The <span style="color:red; font-style:italic; font-weight:bold;">all-border</span> mixin is accepting 4 arguments: <span style="font-style:italic; font-weight:bold;">\$var_border_top_width</span>, <span style="font-style:italic; font-weight:bold;">\$var_border_right_width</span>, <span style="font-style:italic; font-weight:bold;">\$var_border_bottom_width</span> and <span style="font-style:italic; font-weight:bold;">\$var_border_left_width</span>. This mixin will set up the following CSS properties: border-width, border-style: solid and border-color: #000000. Examples of usage:
    
    * Setting up the top border:
       <span style="color:red; font-weight:bold;">
