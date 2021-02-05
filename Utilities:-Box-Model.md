@@ -1,5 +1,4 @@
 TABLE OF CONTENTS:
-
   - [Box Model: all-border() <a name="all_border"></a>](#box-model-all-border-)
   - [Box Model: all-margin() <a name="all_margin"></a>](#box-model-all-margin-)
   - [Box Model: all-padding() <a name="all_padding"></a>](#box-model-all-padding-)
