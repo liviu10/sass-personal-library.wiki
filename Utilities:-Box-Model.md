@@ -1,14 +1,15 @@
 TABLE OF CONTENTS:
 
-- [Box Model: all-border() <a name="all_border"></a>](#box-model-all-border-)
-- [Box Model: all-margin() <a name="all_margin"></a>](#box-model-all-margin-)
-- [Box Model: all-padding() <a name="all_padding"></a>](#box-model-all-padding-)
-- [Box Model: border-radius() <a name="border_radius"></a>](#box-model-border-radius-)
-- [Box Model: box-shadow() <a name="box_shadow"></a>](#box-model-box-shadow-)
-- [Box Model: width() and height() <a name="width_height"></a>](#box-model-width-and-height-)
+  - [Box Model: all-border() <a name="all_border"></a>](#box-model-all-border-)
+  - [Box Model: all-margin() <a name="all_margin"></a>](#box-model-all-margin-)
+  - [Box Model: all-padding() <a name="all_padding"></a>](#box-model-all-padding-)
+  - [Box Model: border-radius() <a name="border_radius"></a>](#box-model-border-radius-)
+  - [Box Model: box-shadow() <a name="box_shadow"></a>](#box-model-box-shadow-)
+  - [Box Model: width() and height() <a name="width_height"></a>](#box-model-width-and-height-)
 
 ## Box Model: all-border() <a name="all_border"></a>
 
+   To import this mixin just add the following line to your scss file: <span style="color:red; font-style:italic; font-weight:bold;">@import 'utilities/box_model/_all-border';</span>
    The <span style="color:red; font-style:italic; font-weight:bold;">all-border</span> mixin is accepting 4 arguments: <span style="font-style:italic; font-weight:bold;">\$var_border_top_width</span>, <span style="font-style:italic; font-weight:bold;">\$var_border_right_width</span>, <span style="font-style:italic; font-weight:bold;">\$var_border_bottom_width</span> and <span style="font-style:italic; font-weight:bold;">\$var_border_left_width</span>. This mixin will set up the following CSS properties: border-width, border-style: solid and border-color: #000000. Examples of usage:
    
    * Setting up the top border:
@@ -45,6 +46,7 @@ TABLE OF CONTENTS:
       </span>
 ## Box Model: all-margin() <a name="all_margin"></a>
 
+   To import this mixin just add the following line to your scss file: <span style="color:red; font-style:italic; font-weight:bold;">@import 'utilities/box_model/_all-margin';</span>
    The <span style="color:red; font-style:italic; font-weight:bold;">all-margin</span> and <span style="color:red; font-style:italic; font-weight:bold;">horizontal-vertical-margin</span> mixin accepts 4 arguments: <span style="font-style:italic; font-weight:bold;">\$var_margin_top</span>, <span style="font-style:italic; font-weight:bold;">\$var_margin_right</span>, <span style="font-style:italic; font-weight:bold;">\$var_margin_bottom</span> and <span style="font-style:italic; font-weight:bold;">\$var_margin_left</span>. These mixins will set up the following CSS properties: margin top, right, bottom or left and will convert the number of pixels to rem unit of measure. Examples of usage:
 
    * Setting up the top margin:
@@ -89,6 +91,7 @@ TABLE OF CONTENTS:
       </span>
 ## Box Model: all-padding() <a name="all_padding"></a>
 
+   To import this mixin just add the following line to your scss file: <span style="color:red; font-style:italic; font-weight:bold;">@import 'utilities/box_model/_all-padding';</span>
    The <span style="color:red; font-style:italic; font-weight:bold;">all-padding</span> and <span style="color:red; font-style:italic; font-weight:bold;">horizontal-vertical-padding</span> mixin accepts 4 arguments: <span style="font-style:italic; font-weight:bold;">\$var_padding_top</span>, <span style="font-style:italic; font-weight:bold;">\$var_padding_right</span>, <span style="font-style:italic; font-weight:bold;">\$var_padding_bottom</span> and <span style="font-style:italic; font-weight:bold;">\$var_padding_left</span>. These mixins will set up the following CSS properties: padding top, right, bottom or left and will convert the number of pixels to rem unit of measure. Examples of usage:
 
    * Setting up the top padding:
@@ -133,6 +136,7 @@ TABLE OF CONTENTS:
       </span>
 ## Box Model: border-radius() <a name="border_radius"></a>
 
+   To import this mixin just add the following line to your scss file: <span style="color:red; font-style:italic; font-weight:bold;">@import 'utilities/box_model/_border-radius';</span>
    The <span style="color:red; font-style:italic; font-weight:bold;">border-radius</span>, <span style="color:red; font-style:italic; font-weight:bold;">left-border-radius</span> and <span style="color:red; font-style:italic; font-weight:bold;">right-border-radius</span> mixin accepts 2 to 4 arguments: <span style="font-style:italic; font-weight:bold;">\$var_border_top_left_radius</span>, <span style="font-style:italic; font-weight:bold;">\$var_border_top_right_radius</span>, <span style="font-style:italic; font-weight:bold;">\$var_border_bottom_right_radius</span> and <span style="font-style:italic; font-weight:bold;">\$var_border_bottom_left_radius</span>. These mixins will set up the following CSS properties: padding top, right, bottom or left and will convert the number of pixels to rem unit of measure. Examples of usage:
 
    * Setting up all the corners to be rounded:
@@ -153,6 +157,7 @@ TABLE OF CONTENTS:
       </span>
 ## Box Model: box-shadow() <a name="box_shadow"></a>
 
+   To import this mixin just add the following line to your scss file: <span style="color:red; font-style:italic; font-weight:bold;">@import 'utilities/box_model/_box-shadow';</span>
    The <span style="color:red; font-style:italic; font-weight:bold;">box-shadow</span> mixin accepts 4 arguments: <span style="font-style:italic; font-weight:bold;">\$var_h-offset</span>, <span style="font-style:italic; font-weight:bold;">\$var_v-offset</span>, <span style="font-style:italic; font-weight:bold;">\$var_blur</span> and <span style="font-style:italic; font-weight:bold;">\$var_color</span>. These mixins will set up the following CSS properties: padding top, right, bottom or left and will convert the number of pixels to rem unit of measure. Examples of usage:
 
    * Setting up all the corners to be rounded:
@@ -161,6 +166,7 @@ TABLE OF CONTENTS:
       </span>
 ## Box Model: width() and height() <a name="width_height"></a>
 
+   To import this mixin just add the following line to your scss file: <span style="color:red; font-style:italic; font-weight:bold;">@import 'utilities/box_model/_width-height';</span>
    The <span style="color:red; font-style:italic; font-weight:bold;">width</span> and <span style="color:red; font-style:italic; font-weight:bold;">height</span> mixin accepts 1 argument: <span style="font-style:italic; font-weight:bold;">\$var_width</span> and <span style="font-style:italic; font-weight:bold;">\$var_height</span>. These mixins will set up the following CSS properties: width or height and will convert the number of pixels to rem unit of measurement. Examples of usage:
 
    * Setting up width to 100px:
